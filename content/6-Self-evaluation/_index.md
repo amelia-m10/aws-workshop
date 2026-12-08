@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-During my internship in the **First Cloud AI Journey (FCAJ) program** from **14/09/2026** to **29/11/2026**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
+During my internship in the **First Cloud AI Journey (FCAJ) program** from **14/09/2026** to **14/12/2026**, I had the opportunity to learn, practice, and apply the knowledge acquired in school to a real-world working environment.  
 I participated in building the **AWS Phishing Detection Engine**, a serverless system that scores links, emails, and files with a Trust Score from 0 to 100. I was responsible for the detection workers and the Scoring Engine, through which I improved my skills in **Python programming, serverless architecture on AWS (Lambda, SQS, DynamoDB, API Gateway, S3), security thinking (SSRF protection, least privilege, API key management), unit testing, technical documentation, cost estimation, and teamwork with the infrastructure and frontend members**.
 
 In terms of work ethic, I always strived to complete tasks well, followed the guidance of the mentors, kept a weekly worklog, and actively engaged with my teammates to improve work efficiency.
