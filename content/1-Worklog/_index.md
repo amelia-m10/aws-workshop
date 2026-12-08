@@ -35,3 +35,7 @@ The weekly contents are as follows:
 **Week 10:** [Adding reputation sources, SSRF hardening, and end-to-end testing with the frontend](1.10-week10/)
 
 **Week 11:** [Finalizing the documentation, Proposal, and Workshop, the final demo, and cleaning up resources](1.11-week11/)
+
+**Week 12:** [Build the detection workers and the first version of the Scoring Engine (Trust Score) for the AWS Phishing Detection Engine; attend the AWS re:Invent 2026 Watch & Build Party and practice Kiro and AI-SDLC.](1.12-week12/)
+
+**Week 13:** [Test and improve the Scoring Engine, review project security (SSRF protection, least-privilege IAM, API keys outside the code), and write the event report.](1.13-week13/)

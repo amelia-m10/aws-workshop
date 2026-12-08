@@ -35,3 +35,7 @@ Nội dung từng tuần như sau:
 **Tuần 10:** [Thêm các nguồn reputation, gia cố chống SSRF và kiểm thử end-to-end cùng frontend](1.10-week10/)
 
 **Tuần 11:** [Hoàn thiện tài liệu, Proposal và Workshop, demo cuối và dọn dẹp tài nguyên](1.11-week11/)
+
+**Tuần 12:** [Xây dựng các detection worker và phiên bản đầu tiên của Scoring Engine (Trust Score) cho AWS Phishing Detection Engine; tham dự AWS re:Invent 2026 Watch & Build Party và thực hành Kiro cùng AI-SDLC.](1.12-week12/)
+
+**Tuần 13:** [Kiểm thử và cải thiện Scoring Engine, rà soát bảo mật dự án (chống SSRF, IAM đặc quyền tối thiểu, API key ngoài code) và viết báo cáo sự kiện.](1.13-week13/)
