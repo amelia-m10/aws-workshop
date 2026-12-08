@@ -24,7 +24,7 @@ During the internship I built a complete serverless system on AWS. I learned to 
 The program has a strong learn-and-share culture: people share notes, ask questions openly, and discuss ideas in a respectful way. In my team, we split the roles clearly, connected our parts through an agreed API contract, and helped each other during the end-to-end tests. This made me feel like a real part of the team even as an intern.
 
 **6. Internship Policies / Benefits**  
-The program has a clear 11-week structure with weekly objectives and deliverables, which made it easy to plan my time. Access to AWS learning resources and the Free Tier for hands-on practice, together with invitations to community events, were the biggest benefits for me. One suggestion is to give interns a short checklist on cost control and resource cleanup in the first week.
+The program has a clear 13-week structure with weekly objectives and deliverables, which made it easy to plan my time. Access to AWS learning resources and the Free Tier for hands-on practice, together with invitations to community events, were the biggest benefits for me. One suggestion is to give interns a short checklist on cost control and resource cleanup in the first week.
 
 ---
 
