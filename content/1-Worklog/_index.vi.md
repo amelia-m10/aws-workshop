@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-Worklog này ghi lại **11 tuần** của tôi trong chương trình thực tập First Cloud AI Journey (FCAJ), từ **14/09/2026** đến **27/11/2026**.
+Worklog này ghi lại **13 tuần** của tôi trong chương trình thực tập First Cloud AI Journey (FCAJ), từ **14/09/2026** đến **14/12/2026**.
 
 **Cách tôi thực hiện:** mỗi tuần tôi viết một báo cáo gồm mục tiêu, các công việc theo từng ngày kèm ngày thực hiện và tài liệu tham khảo, cùng thành quả của tuần. Tôi cũng tham gia hai sự kiện cộng đồng: AWS Cloud Day và AI Day Watch Party, và sự kiện về kiến trúc cloud, software factory và phát triển nghề nghiệp.
 
