@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 1. </b> "
 ---
 
-This worklog records my **11 weeks** in the First Cloud AI Journey (FCAJ) internship program, from **14/09/2026** to **29/11/2026**.
+This worklog records my **13 weeks** in the First Cloud AI Journey (FCAJ) internship program, from **14/09/2026** to **14/12/2026**.
 
 **How I completed it:** every week I wrote a report with the objectives, the daily tasks with their dates and reference materials, and the achievements of the week. I also joined two community events: the AWS Cloud Day and AI Day Watch Party, and the event on cloud architecture, software factories, and career growth.
 
