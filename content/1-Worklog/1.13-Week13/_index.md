@@ -20,7 +20,7 @@ pre: " <b> 1.13. </b> "
 | 3   | - Write the summary report of the AWS re:Invent 2026 Watch & Build Party in English and Vietnamese. <br> - Upload the report to the worklog. | 08/12/2026 | 08/12/2026 | <https://luma.com/2ji5zv18> |
 | 4   | - Write down the requirements and test cases for the scoring rules (signals, weights, and confidence level) before changing the code, following the spec-first habit from the event. | 09/12/2026 | 09/12/2026 | <https://github.com/thgdoge/AWS-Phishing-Detection> |
 | 5   | - Test the Scoring Engine with safe links, suspicious links, and known malicious samples. <br> - Adjust the scoring rules based on the results. | 10/12/2026 | 10/12/2026 | <https://github.com/thgdoge/AWS-Phishing-Detection> |
-| 6   | - Review the security of the project: SSRF protection, least-privilege IAM roles, and API keys kept outside the code. <br> - Update the project notes and summarize the week. | 11/12/2026 | 11/12/2026 | Project repository <br> <https://cloudjourney.awsfcaj.com/> |
+| 6   | - Review the security of the project: SSRF protection, least-privilege IAM roles, and API keys kept outside the code. <br> - Update the project notes and summarize the week. | 11/12/2026 | 11/12/2026 | <https://cloudjourney.awsfcaj.com/> |
 
 
 ### Week 13 Achievements:
