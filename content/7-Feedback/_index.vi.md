@@ -24,7 +24,7 @@ Trong kỳ thực tập, tôi xây dựng một hệ thống serverless hoàn ch
 Chương trình có văn hóa học hỏi và chia sẻ rõ nét: mọi người chia sẻ ghi chú, đặt câu hỏi cởi mở và trao đổi ý tưởng một cách tôn trọng. Trong nhóm của tôi, chúng tôi phân chia vai trò rõ ràng, kết nối các phần bằng API contract đã thống nhất và hỗ trợ nhau khi chạy kiểm thử end-to-end. Điều này khiến tôi cảm thấy mình là một phần của nhóm, dù chỉ là thực tập sinh.
 
 **6. Chính sách / Quyền lợi thực tập**  
-Chương trình có cấu trúc 11 tuần rõ ràng với mục tiêu và sản phẩm theo từng tuần, giúp tôi dễ lập kế hoạch thời gian. Quyền lợi lớn nhất với tôi là được tiếp cận tài liệu học AWS và Free Tier để thực hành, cùng với lời mời tham gia các sự kiện cộng đồng. Một gợi ý là nên phát cho thực tập sinh một checklist ngắn về kiểm soát chi phí và dọn dẹp tài nguyên ngay từ tuần đầu.
+Chương trình có cấu trúc 13 tuần rõ ràng với mục tiêu và sản phẩm theo từng tuần, giúp tôi dễ lập kế hoạch thời gian. Quyền lợi lớn nhất với tôi là được tiếp cận tài liệu học AWS và Free Tier để thực hành, cùng với lời mời tham gia các sự kiện cộng đồng. Một gợi ý là nên phát cho thực tập sinh một checklist ngắn về kiểm soát chi phí và dọn dẹp tài nguyên ngay từ tuần đầu.
 
 ---
 
