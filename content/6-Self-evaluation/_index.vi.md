@@ -6,7 +6,7 @@ chapter: false
 pre: " <b> 6. </b> "
 ---
 
-Trong thời gian thực tập tại **chương trình First Cloud AI Journey (FCAJ)** từ **14/09/2026** đến **29/11/2026**, tôi có cơ hội học tập, thực hành và áp dụng kiến thức đã học ở trường vào môi trường làm việc thực tế.  
+Trong thời gian thực tập tại **chương trình First Cloud AI Journey (FCAJ)** từ **14/09/2026** đến **14/12/2026**, tôi có cơ hội học tập, thực hành và áp dụng kiến thức đã học ở trường vào môi trường làm việc thực tế.  
 Tôi tham gia xây dựng **AWS Phishing Detection Engine**, một hệ thống serverless chấm Trust Score từ 0 đến 100 cho link, email và file. Tôi phụ trách phần các detection worker và Scoring Engine, qua đó cải thiện các kỹ năng về **lập trình Python, kiến trúc serverless trên AWS (Lambda, SQS, DynamoDB, API Gateway, S3), tư duy bảo mật (chống SSRF, đặc quyền tối thiểu, quản lý API key), kiểm thử đơn vị, viết tài liệu kỹ thuật, ước tính chi phí và làm việc nhóm với các thành viên phụ trách hạ tầng và frontend**.
 
 Về tác phong làm việc, tôi luôn cố gắng hoàn thành tốt công việc được giao, làm theo hướng dẫn của các mentor, duy trì worklog hằng tuần và chủ động trao đổi với các bạn trong nhóm để nâng cao hiệu quả công việc.
